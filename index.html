@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMJan Gravity Scene</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+
+    <main class="page-shell">
+      <section class="hero">
+        <p class="eyebrow">3D Motion Landing</p>
+        <h1>Наклоняй устройство и гоняй фигуры по гравитационной арене.</h1>
+        <p class="hero-copy">
+          Каждая фигура мечена <span>@BMJan</span>, двигается с физикой, вращается
+          в 3D и реагирует на наклон телефона. На компьютере работает управление
+          мышью.
+        </p>
+
+        <div class="actions">
+          <button class="sensor-button" id="sensorButton" type="button">
+            Включить управление наклоном
+          </button>
+          <a class="ghost-link" href="https://t.me/BMJAN" target="_blank" rel="noreferrer">
+            Telegram @BMJAN
+          </a>
+        </div>
+
+        <div class="credits">
+          <a href="https://t.me/BMJAN" target="_blank" rel="noreferrer">Канал BMJAN</a>
+          <a href="https://t.me/mctvey" target="_blank" rel="noreferrer">Разработчик: @mctvey</a>
+        </div>
+      </section>
+
+      <section class="stage-wrap">
+        <div class="hud">
+          <span>Gravity Field</span>
+          <span id="gravityReadout">x 0.00 / y 0.24</span>
+        </div>
+
+        <div class="stage" id="stage" aria-label="Интерактивная 3D сцена">
+          <div class="shape cube" data-size="132" data-x="12" data-y="14" data-vx="1.1" data-vy="-0.2">
+            <div class="shadow"></div>
+            <div class="shape-core">
+              <div class="face front">@BMJan</div>
+              <div class="face back">@BMJan</div>
+              <div class="face right">@BMJan</div>
+              <div class="face left">@BMJan</div>
+              <div class="face top">@BMJan</div>
+              <div class="face bottom">@BMJan</div>
+            </div>
+          </div>
+
+          <div class="shape diamond" data-size="118" data-x="64" data-y="12" data-vx="-0.7" data-vy="0.5">
+            <div class="shadow"></div>
+            <div class="shape-core">
+              <div class="facet facet-a">@BMJan</div>
+              <div class="facet facet-b">@BMJan</div>
+              <div class="facet facet-c">@BMJan</div>
+              <div class="facet facet-d">@BMJan</div>
+            </div>
+          </div>
+
+          <div class="shape orb" data-size="102" data-x="34" data-y="58" data-vx="0.2" data-vy="-1.2">
+            <div class="shadow"></div>
+            <div class="shape-core">
+              <div class="orb-shell"></div>
+              <span>@BMJan</span>
+            </div>
+          </div>
+
+          <div class="shape prism" data-size="146" data-x="72" data-y="58" data-vx="-0.9" data-vy="-0.7">
+            <div class="shadow"></div>
+            <div class="shape-core">
+              <div class="face front">@BMJan</div>
+              <div class="face back">@BMJan</div>
+              <div class="face side side-a">@BMJan</div>
+              <div class="face side side-b">@BMJan</div>
+              <div class="face cap top">@BMJan</div>
+              <div class="face cap bottom">@BMJan</div>
+            </div>
+          </div>
+
+          <div class="shape coin" data-size="92" data-x="52" data-y="32" data-vx="1.2" data-vy="0.4">
+            <div class="shadow"></div>
+            <div class="shape-core">
+              <div class="coin-face front">@BMJan</div>
+              <div class="coin-face back">@BMJan</div>
+              <div class="coin-edge"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
